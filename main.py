@@ -1,16 +1,9 @@
 
-number = int(input("Введите число: "))
+summa = int(input("Введите сумму покупки: "))
+card = input("Есть карта лояльности? (да/нет): ")
 
-is_even = number % 2 == 0
-is_positive = number > 0
+if summa > 500000 or (card == "да" and summa > 200000):
+    print("Скидка есть")
+else:
+    print("Скидки нет")
 
-if number == 0:
-    print("Число равно нулю")
-elif is_even and is_positive:
-    print("Чётное и положительное")
-elif is_even and number < 0:
-    print("Чётное и отрицательное")
-elif not is_even and is_positive:
-    print("Нечётное и положительное")
-elif not is_even and number < 0:
-    print("Нечётное и отрицательное")
